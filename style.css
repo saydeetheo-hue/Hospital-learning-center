@@ -1,0 +1,52 @@
+header{
+background-color: #00ffff;
+border-radius: 20px;
+padding: 2opx;
+}
+nav,a{
+    background-color: rgb(204, 204, 218);
+    text-decoration: none;
+    text-align: center;
+    color: black;
+}
+h1,p{
+    text-align: center;
+}
+.card{
+    background-image: url(../Victoria-Falls-___.webp);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.grid{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 1opx;
+    border-radius: 40px;
+    align-items: center;
+    background-color: aqua;
+    padding: 20px;
+}
+body{
+    margin: 0;
+}
+.big-video{
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    min-width: 100;
+    min-height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+button{
+    background-color: black;
+    color: #00ffff;
+    align-items: center;
+    border-radius: 5px;
+    padding: 12px 25px;
+    margin-top: 20px;
+    cursor: pointer;
+    font-size: 16px;
+    border: none;
+}
